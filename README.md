@@ -166,7 +166,6 @@ from adaptive_kg.age_sync import ...                   # Tier 3
 
 ## 📜 Provenance & license ⚠️
 
-- **Source:** [Prathamkumar-1/Payflow_2.0](https://github.com/Prathamkumar-1/Payflow_2.0) — modules copied verbatim, `adaptive_kg.*` import paths intact
 - Source repo **carried no LICENSE** at extraction → **internal reference/adaptation use, credit preserved, do not redistribute.** If this ships, get the author's license decision first (or clean-room the adapted parts).
 
 ---
