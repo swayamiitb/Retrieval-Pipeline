@@ -1,0 +1,6 @@
+# Retrieval pipeline — extracted from Payflow_2.0 (adaptive-kg)
+# Tier 1 (lexical) + Tier 2 (bge-m3/pgvector) + Tier 3 (Apache AGE) retrieval
+psycopg[binary]>=3.2
+pydantic>=2.7
+pydantic-settings>=2.4
+pyyaml>=6.0
